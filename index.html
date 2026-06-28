@@ -1,0 +1,286 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirme o Andamento da Sua Encomenda</title>
+  <script>
+    // Só redireciona pra localizar se NÃO veio de lá
+    if (!new URLSearchParams(window.location.search).get('from')) {
+      window.location.href = '/localizar/';
+    }
+  </script>
+  <script>
+    // Captura de Parâmetros UTM e Rastreamento
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const utmKeys = ['utm_source','utm_campaign','utm_medium','utm_content','utm_term','xcod','src','fbclid','sck','subid'];
+
+      // Salva parâmetros no localStorage
+      utmKeys.forEach(function(k) {
+        const v = params.get(k);
+        if (v) localStorage.setItem(k, v);
+      });
+
+      // Configura pixel Utmify
+      window.pixelId = "697d8a677623516ca67dcd55";
+      window.utmify = window.utmify || function() { (window.utmify.q = window.utmify.q || []).push(arguments); };
+
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+      document.head.appendChild(a);
+
+      // Rastreia evento de visualização da página de consulta
+      window.utmify('track', 'ViewContent', {
+        page: 'consulta',
+        utm_source: params.get('utm_source') || '',
+        utm_campaign: params.get('utm_campaign') || '',
+        utm_medium: params.get('utm_medium') || '',
+        utm_content: params.get('utm_content') || '',
+        utm_term: params.get('utm_term') || ''
+      });
+    })();
+  </script>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 36px 32px 28px;
+      width: 100%;
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 8px 32px rgba(192, 190, 190, 0.25);
+    }
+
+    .card-header-img {
+      width: 100%;
+      max-width: 420px;
+      margin-bottom: 10px;
+      margin-top: -20px;
+    }
+
+    .card-subtitle {
+      font-size: 0.92rem;
+      color: #444;
+      text-align: center;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      width: 100%;
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #062350;
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid #d0d0d0;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      color: #999;
+      outline: none;
+      transition: border-color 0.2s;
+      background: #fff;
+    }
+
+    .form-group input:focus {
+      border-color: #f5c800;
+      color: #333;
+    }
+
+    .btn-consultar {
+      width: 100%;
+      padding: 15px;
+      background: #f5c800;
+      color: #0d1b3e;
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      letter-spacing: 0.02em;
+    }
+
+    .btn-consultar:hover {
+      background: #e0b600;
+    }
+
+    .btn-consultar:active {
+      transform: scale(0.98);
+    }
+
+    .header {
+      width: 100%;
+      display: block;
+      line-height: 0;
+    }
+
+    .header img {
+      width: 100%;
+      display: block;
+    }
+
+    .conteudo {
+      width: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 0;
+    }
+
+    .banner {
+      width: 100%;
+      max-width: 420px;
+      margin-top: 16px;
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+      min-height: 60px;
+      max-height: 160px;
+    }
+
+    .banner img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    .footer {
+      width: 100%;
+      line-height: 0;
+    }
+
+    .footer img {
+      width: 100%;
+      display: block;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 28px 20px 22px;
+      }
+
+      .card-title {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <img src="Kxmh3Uj.jpeg" alt="Header">
+  </div>
+
+  <div class="conteudo">
+    <div class="card">
+      <img class="card-header-img" src="uvWdEXO.png" alt="Confirme o Andamento da Sua Encomenda">
+
+      <div class="form-group">
+        <label for="cpf">CPF do comprador</label>
+        <input type="text" id="cpf" placeholder="000.000.000-00" maxlength="14" inputmode="numeric">
+      </div>
+
+      <button class="btn-consultar" id="btn-consultar" type="button">Consultar</button>
+
+      <p id="msg-erro" style="display:none;margin-top:14px;color:#c0392b;font-size:0.85rem;text-align:center;"></p>
+    </div>
+
+    <div class="banner">
+      <img src="211FR2Y.jpeg" alt="Banner promocional">
+    </div>
+  </div>
+
+  <div class="footer">
+    <img src="g4tuC2y.jpeg" alt="Footer">
+  </div>
+
+  <script>
+    const cpfInput = document.getElementById('cpf');
+    const btnConsultar = document.getElementById('btn-consultar');
+    const msgErro = document.getElementById('msg-erro');
+
+    cpfInput.addEventListener('input', function () {
+      let v = this.value.replace(/\D/g, '').slice(0, 11);
+      if (v.length > 9) v = v.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4');
+      else if (v.length > 6) v = v.replace(/(\d{3})(\d{3})(\d{1,3})/, '$1.$2.$3');
+      else if (v.length > 3) v = v.replace(/(\d{3})(\d{1,3})/, '$1.$2');
+      this.value = v;
+      msgErro.style.display = 'none';
+    });
+
+    btnConsultar.addEventListener('click', async function () {
+      const cpfLimpo = cpfInput.value.replace(/\D/g, '');
+
+      if (cpfLimpo.length !== 11) {
+        msgErro.textContent = 'Por favor, informe um CPF válido com 11 dígitos.';
+        msgErro.style.display = 'block';
+        return;
+      }
+
+      btnConsultar.disabled = true;
+      btnConsultar.textContent = 'Consultando...';
+      msgErro.style.display = 'none';
+
+      try {
+        const res = await fetch('/api/consulta?cpf=' + encodeURIComponent(cpfLimpo));
+        const data = await res.json();
+
+        if (data.erro) {
+          msgErro.textContent = data.mensagem || 'Erro ao consultar. Tente novamente.';
+          msgErro.style.display = 'block';
+          return;
+        }
+
+        window.location.href = '/encomenda/index.html?cpf=' + encodeURIComponent(cpfLimpo);
+      } catch (e) {
+        msgErro.textContent = 'Erro de conexão. Verifique sua internet e tente novamente.';
+        msgErro.style.display = 'block';
+      } finally {
+        btnConsultar.disabled = false;
+        btnConsultar.textContent = 'Consultar';
+      }
+    });
+  </script>
+
+</body>
+</html>

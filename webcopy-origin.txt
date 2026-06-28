@@ -1,0 +1,32 @@
+Uri: https://correioentregador.vercel.app/correios/images/correios.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\correios\images\correios.png
+Content Type: image/png
+
+Uri: https://i.imgur.com/cEn15gK.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\cEn15gK.png
+Content Type: image/png
+
+Uri: https://i.imgur.com/M3dE1nq.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\M3dE1nq.png
+Content Type: image/png
+
+Uri: https://i.imgur.com/mS42K4y.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\mS42K4y.png
+Content Type: image/png
+
+Uri: https://i.imgur.com/qystkyS.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\qystkyS.png
+Content Type: image/png
+
+Uri: https://pac-correiosbr.vercel.app/encomenda/index.html?cpf=
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\encomenda\index.html
+Content Type: text/html
+
+Uri: https://pac-correiosbr.vercel.app/encomenda/public/image copy.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\encomenda\public\image copy.png
+Content Type: image/png
+
+Uri: https://pac-correiosbr.vercel.app/encomenda/public/image.png
+File Name: C:\Downloaded Web Sites\pac-correiosbr.vercel.app\encomenda\public\image.png
+Content Type: image/png
+
